@@ -1,0 +1,10 @@
+.gradle/
+/bin/
+/build/
+/dist/
+.idea/workspace.xml
+.settings/
+python/.venv/
+python/model/finetune/Anabasisv3/
+__pycache__/
+*.py[cod]

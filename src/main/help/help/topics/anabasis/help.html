@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<HTML>
+  <HEAD>
+    <META http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <TITLE>Anabasis</TITLE>
+    <LINK rel="stylesheet" type="text/css" href="help/shared/DefaultStyle.css">
+  </HEAD>
+  <BODY>
+    <H1><a name="HelpAnchor"></a>Anabasis</H1>
+    <P>Place the cursor inside a function and choose <B>Tools &gt; Anabasis
+    &gt; Rename Variables in Current Function</B>. The plugin sends the function and variable
+    metadata to the configured Python entry point, then applies the recovered function,
+    parameter, and local-variable names in Ghidra. It does not apply inferred data types or
+    structure layouts.</P>
+    <P>To process all defined (non-external) functions in the open program, choose <B>Tools &gt;
+    Anabasis &gt; Rename All Functions in Current Program</B>. This opens a cancellable, non-modal
+    progress window. <B>Apply Current Function and Stop</B> finishes the current inference, applies
+    its names, saves progress, and stops; Cancel stops immediately after the last committed
+    inference, preserving earlier changes. Run the batch action again to resume. Progress is stored
+    in the program database, so
+    save the Ghidra program to preserve it across sessions. Functions that cannot be decompiled or
+    whose names Ghidra rejects are skipped.</P>
+    <P>On first use, the plugin installs a private Python runtime and its pinned dependencies in
+    the current user's home directory; Python does not need to be installed globally. Initial
+    setup requires internet access and several gigabytes of disk space. Runtime setup supports
+    64-bit Windows and glibc-based Linux with an NVIDIA GPU and a CUDA 12.8-compatible driver.
+    Configure an
+    optional <B>Python entry point</B> in the tool options category named <B>Anabasis</B>. The
+    Python process reads one JSON request from
+    standard input and writes one JSON response to standard output. Diagnostics belong on standard
+    error. See the project README for the protocol details.</P>
+  </BODY>
+</HTML>

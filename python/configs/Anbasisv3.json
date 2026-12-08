@@ -1,0 +1,4 @@
+{
+"base_model": "unsloth/Qwen2.5-Coder-7B-Instruct-bnb-4bit",
+"finetune_path": "model/finetune/Anabasisv3"
+}

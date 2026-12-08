@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tocroot>
+	<tocref id="Ghidra Functionality">
+		<tocdef id="HelpAnchor" text="Anabasis"
+			target="help/topics/anabasis/help.html" />
+	</tocref>
+</tocroot>
