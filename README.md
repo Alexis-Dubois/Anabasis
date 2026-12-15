@@ -18,9 +18,21 @@ With JDK 17 and Ghidra installed, run `.\gradlew.bat buildExtension` on Windows 
 If the Anabasis actions or options do not appear, confirm the plugin is enabled in the CodeBrowser
 tool and restart Ghidra after installing the extension.
 
+## Model setup
+
+The Anabasisv3 fine-tuned adapter must be present before the first run. Download the repository
+contents from [Hugging Face](https://huggingface.co/Alexis-Dubois/Anabasisv3/tree/main) into
+`python/model/finetune/Anabasisv3`. From the project root, install the Hugging Face CLI if needed
+and download the files:
+
+```text
+python -m pip install -U huggingface_hub
+hf download Alexis-Dubois/Anabasisv3 --local-dir python/model/finetune/Anabasisv3
+```
+
 ## First use
 
-The first run downloads and prepares the Python runtime and model. An internet connection and
+The first run downloads and prepares the Python runtime and base model. An internet connection and
 several gigabytes of free disk space are required. Anabasis currently supports 64-bit Windows and
 Linux systems with a compatible NVIDIA GPU.
 
